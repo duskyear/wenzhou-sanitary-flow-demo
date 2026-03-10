@@ -1,0 +1,24 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="40" fill="#F4F7FA"/>
+  <rect x="60" y="60" width="1080" height="780" rx="30" fill="white" stroke="#D6DDE5" stroke-width="8"/>
+  <rect x="120" y="120" width="960" height="120" rx="24" fill="#0F2F4A"/>
+  <rect x="160" y="160" width="320" height="22" rx="11" fill="#D9E8F5"/>
+  <rect x="160" y="198" width="220" height="18" rx="9" fill="#A9C2D8"/>
+  <rect x="120" y="300" width="440" height="220" rx="26" fill="#F7FAFC" stroke="#D6DDE5" stroke-width="4"/>
+  <rect x="640" y="300" width="440" height="220" rx="26" fill="#F7FAFC" stroke="#D6DDE5" stroke-width="4"/>
+  <rect x="120" y="560" width="440" height="220" rx="26" fill="#F7FAFC" stroke="#D6DDE5" stroke-width="4"/>
+  <rect x="640" y="560" width="440" height="220" rx="26" fill="#F7FAFC" stroke="#D6DDE5" stroke-width="4"/>
+  <circle cx="240" cy="398" r="42" fill="#D9E8F5" stroke="#174F7E" stroke-width="12"/>
+  <path d="M220 398H260" stroke="#174F7E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M430 360H510" stroke="#174F7E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M430 398H510" stroke="#174F7E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M430 436H510" stroke="#174F7E" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="760" cy="398" r="42" fill="#D9E8F5" stroke="#174F7E" stroke-width="12"/>
+  <path d="M740 398H780" stroke="#174F7E" stroke-width="10" stroke-linecap="round"/>
+  <rect x="900" y="352" width="120" height="92" rx="18" fill="#174F7E"/>
+  <circle cx="980" cy="670" r="48" fill="#D9E8F5" stroke="#174F7E" stroke-width="12"/>
+  <rect x="184" y="624" width="112" height="92" rx="18" fill="#174F7E"/>
+  <path d="M340 670H500" stroke="#174F7E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M724 670H844" stroke="#174F7E" stroke-width="18" stroke-linecap="round"/>
+  <path d="M844 670H964" stroke="#1F2933" stroke-width="12" stroke-linecap="round" stroke-dasharray="14 14"/>
+</svg>

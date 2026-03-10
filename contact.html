@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Request a Quote | Wenzhou Sanitary Flow</title>
+    <meta
+      name="description"
+      content="Send your sanitary valve and fittings inquiry to Wenzhou Sanitary Flow for quotation review, product matching, and export-oriented RFQ support."
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body data-page="contact" data-base="./">
+    <div data-site-header></div>
+
+    <main class="page-main">
+      <section class="page-hero" aria-labelledby="rfq-title">
+        <div class="container contact-intro-grid">
+          <div class="stack-lg">
+            <div class="section-header">
+              <span class="section-kicker">RFQ</span>
+              <h1 id="rfq-title">Request a Quote</h1>
+              <p class="lead">
+                Tell us your product type, quantity, material preference and application
+                scenario. Our team will review your request and get back to you with a
+                quotation proposal.
+              </p>
+              <p>
+                This page is designed for industrial product inquiry handling, not online
+                checkout. Please provide practical requirements so we can review product
+                matching, configuration options and quotation preparation more efficiently.
+              </p>
+            </div>
+            <div class="pill-row" aria-label="RFQ focus points">
+              <span class="badge">Sanitary Valves</span>
+              <span class="badge">Tri-Clamp Fittings</span>
+              <span class="badge">OEM / Custom Discussion</span>
+              <span class="badge">Export Support</span>
+            </div>
+          </div>
+
+          <aside class="support-card">
+            <div>
+              <h2>For Faster Quotation</h2>
+              <p>
+                Include the basic product and application details below so we can review
+                your inquiry with fewer follow-up questions.
+              </p>
+            </div>
+            <ul class="bullet-list">
+              <li>Product type</li>
+              <li>Material</li>
+              <li>Quantity</li>
+              <li>Connection type</li>
+              <li>Application scenario</li>
+            </ul>
+            <!-- TODO: Replace placeholder support notes with real quotation workflow details. -->
+          </aside>
+        </div>
+      </section>
+
+      <section class="section alt" aria-labelledby="form-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Inquiry Form</span>
+            <h2 id="form-title">Send Your Inquiry</h2>
+            <p class="section-lead">
+              Share grouped contact, product and technical information for quotation review.
+            </p>
+          </div>
+
+          <div data-form-shell>
+            <div class="contact-layout">
+              <div class="form-panel">
+                <form data-rfq-form data-success-target="rfq-success">
+                  <section class="form-group-card" aria-labelledby="group-contact">
+                    <h3 id="group-contact">Contact Information</h3>
+                    <p class="field-note">
+                      Use business contact details so we can reply to your inquiry clearly.
+                    </p>
+                    <div class="field-grid two-up">
+                      <div class="field">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" required />
+                      </div>
+                      <div class="field">
+                        <label for="company">Company</label>
+                        <input id="company" name="company" type="text" autocomplete="organization" />
+                      </div>
+                      <div class="field">
+                        <label for="country">Country</label>
+                        <input id="country" name="country" type="text" autocomplete="country-name" />
+                      </div>
+                      <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" required />
+                      </div>
+                      <div class="field">
+                        <label for="whatsapp">WhatsApp</label>
+                        <input id="whatsapp" name="whatsapp" type="text" autocomplete="tel" />
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="form-group-card" aria-labelledby="group-product">
+                    <h3 id="group-product">Product Requirements</h3>
+                    <p class="field-note">
+                      Let us know the item and basic configuration you need quoted.
+                    </p>
+                    <div class="field-grid two-up">
+                      <div class="field">
+                        <label for="product-interest">Product of Interest</label>
+                        <select id="product-interest" name="product-interest" required>
+                          <option value="">Select a product</option>
+                          <option>Sanitary Butterfly Valve</option>
+                          <option>Sanitary Ball Valve</option>
+                          <option>Tri-Clamp Fittings</option>
+                          <option>Check Valve</option>
+                          <option>Sight Glass</option>
+                          <option>Multiple Products</option>
+                        </select>
+                      </div>
+                      <div class="field">
+                        <label for="quantity">Quantity</label>
+                        <input id="quantity" name="quantity" type="text" required />
+                      </div>
+                      <div class="field">
+                        <label for="material-preference">Material Preference</label>
+                        <select id="material-preference" name="material-preference">
+                          <option value="">Select material</option>
+                          <option>SS304</option>
+                          <option>SS316L</option>
+                          <option>Not Sure Yet</option>
+                        </select>
+                      </div>
+                      <div class="field">
+                        <label for="connection-type">Connection Type</label>
+                        <input id="connection-type" name="connection-type" type="text" placeholder="Tri-Clamp, Weld End, Threaded" />
+                      </div>
+                      <div class="field">
+                        <label for="size-requirement">Size Requirement</label>
+                        <input id="size-requirement" name="size-requirement" type="text" placeholder="Example: 1.5 in, DN40" />
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="form-group-card" aria-labelledby="group-application">
+                    <h3 id="group-application">Application Information</h3>
+                    <p class="field-note">
+                      Application context helps narrow the right sanitary configuration.
+                    </p>
+                    <div class="field-grid two-up">
+                      <div class="field">
+                        <label for="target-industry">Target Industry</label>
+                        <select id="target-industry" name="target-industry">
+                          <option value="">Select industry</option>
+                          <option>Food Processing</option>
+                          <option>Beverage</option>
+                          <option>Dairy</option>
+                          <option>Pharmaceutical</option>
+                          <option>Other Hygienic Process Use</option>
+                        </select>
+                      </div>
+                      <div class="field">
+                        <label for="application-scenario">Application Scenario</label>
+                        <input id="application-scenario" name="application-scenario" type="text" placeholder="Transfer line, tank outlet, CIP section" />
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="form-group-card" aria-labelledby="group-technical">
+                    <h3 id="group-technical">Technical Requirements</h3>
+                    <p class="field-note">
+                      Add any seal, pressure, polishing or custom requirements here.
+                    </p>
+                    <div class="field-grid">
+                      <div class="field">
+                        <label for="message">Message / Technical Details</label>
+                        <textarea id="message" name="message" required></textarea>
+                      </div>
+                    </div>
+                  </section>
+
+                  <div class="button-group">
+                    <button class="button button-primary" type="submit">Request a Quote</button>
+                    <a class="button button-secondary" href="./products/index.html">Explore Products</a>
+                  </div>
+                  <p class="field-note">
+                    This demo form shows a success state only.
+                    <!-- TODO: Connect this form to a real inquiry handling service or email workflow. -->
+                  </p>
+                </form>
+              </div>
+
+              <aside class="support-panel">
+                <div>
+                  <h3>Inquiry Support</h3>
+                  <p>
+                    We organize RFQ review around product fit, configuration clarity and
+                    overseas communication needs.
+                  </p>
+                </div>
+
+                <div class="support-block">
+                  <h4>Response Time</h4>
+                  <p>We aim to review your request within 24-48 hours.</p>
+                </div>
+
+                <div class="support-block">
+                  <h4>Customization</h4>
+                  <p>OEM and custom configuration requests are welcome.</p>
+                </div>
+
+                <div class="support-block">
+                  <h4>Need Multiple Products?</h4>
+                  <p>You can include more than one item in the same inquiry.</p>
+                </div>
+
+                <div class="support-block">
+                  <h4>Alternative Contact</h4>
+                  <div class="detail-list">
+                    <a href="mailto:info@example.com">info@example.com</a>
+                    <a href="https://wa.me/860000000000" target="_blank" rel="noreferrer">+86-000-0000-0000</a>
+                    <span>Business Hours: Mon-Fri 09:00-18:00 (Placeholder)</span>
+                  </div>
+                  <!-- TODO: Replace placeholder email, WhatsApp and business hours with real contact details. -->
+                </div>
+              </aside>
+            </div>
+          </div>
+
+          <div class="success-state" id="rfq-success" hidden>
+            <h2>Thank You for Your Inquiry</h2>
+            <p>
+              Your request has been submitted successfully. We will review your
+              requirements and get back to you soon.
+            </p>
+            <div class="button-group">
+              <a class="button button-primary" href="./index.html">Back to Home</a>
+              <a class="button button-secondary" href="./products/index.html">Explore Products</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="why-inquiry-title">
+        <div class="container">
+          <div class="section-header centered">
+            <span class="section-kicker">Why Inquiry</span>
+            <h2 id="why-inquiry-title">Why Send Us Your Inquiry</h2>
+            <p class="section-lead">
+              The RFQ process is structured to support practical product matching and clear
+              quotation communication.
+            </p>
+          </div>
+
+          <div class="grid grid-4">
+            <article class="card icon-card">
+              <h3>Export-Oriented Communication</h3>
+              <p>
+                Product and inquiry details are handled in a format suitable for overseas
+                buyers and RFQ discussion.
+              </p>
+            </article>
+            <article class="card icon-card">
+              <h3>Product Matching Support</h3>
+              <p>
+                Material, connection type and application context help narrow the right
+                sanitary option.
+              </p>
+            </article>
+            <article class="card icon-card">
+              <h3>OEM / Custom Discussion</h3>
+              <p>
+                Standard products and custom requirement review can be discussed within one
+                inquiry flow.
+              </p>
+            </article>
+            <article class="card icon-card">
+              <h3>Fast Quotation Response</h3>
+              <p>
+                Grouped inquiry details help reduce missing information and speed up review.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" aria-labelledby="faq-tips-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Support Notes</span>
+            <h2 id="faq-tips-title">FAQ / Submission Tips</h2>
+            <p class="section-lead">
+              Use these notes to prepare a more complete sanitary product inquiry.
+            </p>
+          </div>
+
+          <div class="faq-grid">
+            <div class="stack-md">
+              <article class="faq-item">
+                <h3>Can I request custom sizes?</h3>
+                <p>
+                  Yes. Include the required size or dimensional range in your message so we
+                  can review available options.
+                </p>
+              </article>
+              <article class="faq-item">
+                <h3>Can I ask for multiple products in one inquiry?</h3>
+                <p>
+                  Yes. You can list more than one product type and quantity in the same RFQ.
+                </p>
+              </article>
+              <article class="faq-item">
+                <h3>Do you support OEM branding?</h3>
+                <p>
+                  OEM branding and custom discussion can be included as part of your inquiry
+                  details.
+                </p>
+              </article>
+              <article class="faq-item">
+                <h3>What information helps you quote faster?</h3>
+                <p>
+                  Product type, quantity, material, connection type and application scenario
+                  are the most useful starting points.
+                </p>
+              </article>
+            </div>
+
+            <aside class="card stack-md">
+              <div>
+                <h3>Submission Tips</h3>
+                <p>
+                  A clear inquiry helps reduce back-and-forth and improves quotation review.
+                </p>
+              </div>
+              <ul class="bullet-list">
+                <li>Mention the required quantity</li>
+                <li>Tell us the application scenario</li>
+                <li>Include material preference</li>
+                <li>Note any special connection or seal requirements</li>
+              </ul>
+              <div class="divider"></div>
+              <p class="caption">
+                Placeholder contact: info@example.com | +86-000-0000-0000
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-site-footer></div>
+
+    <script src="./assets/js/site.js"></script>
+  </body>
+</html>
+

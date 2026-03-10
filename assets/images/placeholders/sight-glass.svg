@@ -1,0 +1,11 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="40" fill="#F4F7FA"/>
+  <rect x="60" y="60" width="1080" height="780" rx="30" fill="white" stroke="#D6DDE5" stroke-width="8"/>
+  <path d="M170 450H420" stroke="#174F7E" stroke-width="24" stroke-linecap="round"/>
+  <path d="M780 450H1030" stroke="#174F7E" stroke-width="24" stroke-linecap="round"/>
+  <rect x="420" y="320" width="360" height="260" rx="36" fill="#D9E8F5" stroke="#174F7E" stroke-width="16"/>
+  <rect x="500" y="380" width="200" height="140" rx="20" fill="white" stroke="#174F7E" stroke-width="10"/>
+  <circle cx="600" cy="450" r="34" fill="#174F7E" opacity="0.2"/>
+  <rect x="170" y="650" width="860" height="90" rx="20" fill="#F7FAFC" stroke="#D6DDE5" stroke-width="4"/>
+  <text x="600" y="705" fill="#0F2F4A" font-family="Bahnschrift, Trebuchet MS, sans-serif" font-size="52" text-anchor="middle">SIGHT GLASS</text>
+</svg>
